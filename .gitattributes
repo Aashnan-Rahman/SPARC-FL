@@ -1,0 +1,3 @@
+# Preserve the source bytes used by the experiment provenance hashes.
+*.py -text
+*.json -text

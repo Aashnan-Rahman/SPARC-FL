@@ -1,0 +1,9 @@
+/.venv/
+/data_cache/
+/results/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.env
+.env.*
