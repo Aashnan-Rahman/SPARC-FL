@@ -24,6 +24,8 @@ python run_sparc_fl.py --prevalence 40 --run passive_mnist_noniid_FR3_fr40_seed4
 
 Select `--prevalence 30` to use the 30% plan. The runner downloads the benchmark dataset on first use and writes per-round metrics, audit decisions, and the final detection summary to `results/<run-id>/`. Use `--data-dir` and `--output-dir` to choose other locations. The study configurations use CPU execution.
 
+In the historical CSV format, `global_metrics.csv` uses `num_trapped` for the number of selected audit responses. For actual perturbed-model delivery, use the `was_trapped` field in `client_metrics.csv`, which stays zero for ordinary SPARC-FL runs.
+
 ## Repository layout
 
 | Path | Role |
